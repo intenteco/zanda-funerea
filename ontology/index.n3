@@ -1,0 +1,6 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/zanda-funerea> a eco:PsittacineSpecimen ;
+    dct:title "Zanda funerea (Yellow-tailed Black-Cockatoo)" ;
+    eco:primaryTaxon <https://ecopunk.org/entity/taxa/zanda-funerea#taxon> .

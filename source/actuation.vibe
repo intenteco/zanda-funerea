@@ -1,0 +1,74 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// zanda-funerea runtime actuation. Hooks: on_spawn, on_tick, on_trigger, on_macro, summarize_observation.
+
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
+    return {
+        entity_iri: "https://ecopunk.org/entity/taxa/zanda-funerea",
+        domain: "biosphere",
+        grounded_datum_y_m: terrain_y,
+        mechanism_state: "perch_idle_look",
+        body_plan: "psittacine",
+        epoch_year: clamp(epoch_year, 2013.0, 2026.0),
+        non_violent: true
+    };
+}
+
+pure fn on_tick(speed_ms: f64, time_s: f64, wind_ms: f64) {
+    let two_pi = 6.283185307179586;
+    let breath = 0.5 + 0.5 * math.sin(two_pi * 1.4 * time_s);
+    let hop = clamp(speed_ms / 0.8, 0.0, 1.0);
+    let crest = 0.5 + 0.5 * math.sin(two_pi * 0.7 * time_s);
+    return {
+        morph_syrinx_inflate: breath,
+        morph_crest_raise: crest,
+        morph_plumage_ruffle: clamp(wind_ms / 8.0, 0.0, 1.0),
+        clip_weight_perch: 1.0 - hop,
+        clip_weight_forage_or_flight: hop,
+        wind_ms: clamp(wind_ms, 0.0, 16.0)
+    };
+}
+
+pure fn on_trigger(trigger_id: f64, distance_m: f64) {
+    let near_actor = if distance_m < 28.0 { 1.0 } else { 0.0 };
+    let forage = if distance_m < 1.5 { 1.0 } else { 0.0 };
+    return {
+        trigger_id: trigger_id,
+        proximity_wake: near_actor,
+        named_triggers: "trigger_eucalypt_branch_perch trigger_flock_call_chorus trigger_seed_or_blossom_forage trigger_takeoff_on_approach trigger_inspect_specimen",
+        takeoff_on_approach: near_actor,
+        seed_or_blossom_forage: forage,
+        non_violent: true
+    };
+}
+
+pure fn on_macro(macro_id: f64, season_01: f64) {
+    return {
+        macro_id: macro_id,
+        season_01: clamp(season_01, 0.0, 1.0),
+        flock_chorus_blend: clamp(season_01, 0.0, 1.0)
+    };
+}
+
+pure fn summarize_observation(satiety_01: f64, visitors: f64) {
+    return {
+        entity_iri: "https://ecopunk.org/entity/taxa/zanda-funerea",
+        asset_class: "fauna",
+        load_01: clamp(satiety_01, 0.0, 1.0),
+        visitor_count: visitors,
+        summary: "zanda-funerea psittacine toes at y=0; crest, hook bill, folded wing joints; triggers trigger_eucalypt_branch_perch trigger_flock_call_chorus trigger_seed_or_blossom_forage trigger_takeoff_on_approach trigger_inspect_specimen"
+    };
+}
+
+let sample_spawn = on_spawn(0.0, 2024.0);
+let sample_tick = on_tick(0.05, 0.4, 1.2);
+let sample_trigger = on_trigger(1.0, 8.0);
+let sample_macro = on_macro(1.0, 0.6);
+let sample_summary = summarize_observation(0.5, 1.0);

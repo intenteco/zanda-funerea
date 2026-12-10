@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "zanda-funerea",
+  "domain": "biosphere",
+  "work_packet": "TW-19",
+  "entity_iri": "https://ecopunk.org/entity/taxa/zanda-funerea",
+  "entry_source": "source/zanda-funerea.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

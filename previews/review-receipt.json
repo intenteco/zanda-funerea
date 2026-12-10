@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.05488148331642151,
+      0.4008937180042267,
+      0.31172001361846924
+    ],
+    "bounds_min": [
+      -0.05488148331642151,
+      0.0,
+      -0.42208999395370483
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 1.19004225730896,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.20044685900211334,
+      -0.0551849901676178
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 32,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 1.19004225730896,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 15024,
+    "vertex_count": 7594,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 233408,
+    "path": "\\\\?\\C:\\github\\eco-intent\\zanda-funerea\\dist\\zanda-funerea.10d",
+    "sha256": "6fa735fbad983e0dbc377378c5c3f0bc291649691ea788aa81750c28da6d4d60"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 122103,
+      "camera_distance_applied": 1.19004225730896,
+      "camera_distance_requested": 1.19004225730896,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.20044685900211334,
+        -0.0551849901676178
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "ee62a93b52ce7160e9deba02cccc18057cc514fe92e6efb2c6c66e317259a490",
+      "width": 2048
+    },
+    {
+      "bytes": 125111,
+      "camera_distance_applied": 1.19004225730896,
+      "camera_distance_requested": 1.19004225730896,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.20044685900211334,
+        -0.0551849901676178
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "a6adf45344ed80469c77d61ef642429b9af63b0f74b9987a288cc55d963dee88",
+      "width": 2048
+    },
+    {
+      "bytes": 111028,
+      "camera_distance_applied": 1.19004225730896,
+      "camera_distance_requested": 1.19004225730896,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.20044685900211334,
+        -0.0551849901676178
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "0ed68e82470c3f02fc964cc038befd2cfc4aaad0a477e7a1f2ad049b9e6878b5",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-19",
+  "slug": "zanda-funerea",
+  "inspected_by_generator": false
+}

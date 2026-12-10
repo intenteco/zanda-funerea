@@ -1,0 +1,30 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/zanda-funerea> a eco:PsittacineSpecimen ;
+    dct:title "Zanda funerea (Yellow-tailed Black-Cockatoo)" ;
+    dwc:scientificName "Zanda funerea" ;
+    dwc:vernacularName "Yellow-tailed black-cockatoo" ;
+    dwc:order "Psittaciformes" ;
+    dwc:family "Cacatuidae" ;
+    eco:bodyPlan "psittacine" ;
+    eco:bodyLengthM "0.62"^^xsd:decimal ;
+    eco:wingspanM "1.1"^^xsd:decimal ;
+    eco:adultMassKg "0.8"^^xsd:decimal ;
+    eco:groundContact "zygodactyl_toe_y_0" ;
+    eco:nonViolent true ;
+    eco:crestStyle "helmet" ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/zanda-funerea#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/zanda-funerea#socket_beak> ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/zanda-funerea#twin-family> .
+
+<https://ecopunk.org/entity/taxa/zanda-funerea#twin-family> a twin:TwinFamilyManifest ;
+    twin:primaryPhenotype "male" ;
+    twin:dimorphic true ;
+    twin:sexMorph <https://ecopunk.org/entity/taxa/zanda-funerea#sex-male> , <https://ecopunk.org/entity/taxa/zanda-funerea#sex-female> .
+
+<https://ecopunk.org/entity/taxa/zanda-funerea#sex-male> a twin:SexMorph ; twin:sex "male" ; twin:note "Dusky black, small yellow cheek, yellow tail panels, and a dark bill." .
+<https://ecopunk.org/entity/taxa/zanda-funerea#sex-female> a twin:SexMorph ; twin:sex "female" ; twin:note "Larger yellow cheek patch and a paler bill." .

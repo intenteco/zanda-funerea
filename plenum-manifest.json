@@ -1,0 +1,291 @@
+{
+  "schema_version": "yaml-ld-q42/v2",
+  "asset_schema": "hmc-asset-schema/v2",
+  "@id": "https://ecopunk.org/entity/taxa/zanda-funerea",
+  "slug": "zanda-funerea",
+  "title": "Zanda funerea (Yellow-tailed Black-Cockatoo)",
+  "source_repo": "eco-intent",
+  "asset_class": "fauna",
+  "spatial_topology": {
+    "coordinate_frame": {
+      "up": "+Y",
+      "forward": "+Z",
+      "units": "m",
+      "pivot_convention": "base_centered_ground_contact"
+    },
+    "aabb_min_m": [
+      -0.05456,
+      0.0,
+      -0.42209
+    ],
+    "aabb_max_m": [
+      0.05456,
+      0.40079,
+      0.31172
+    ],
+    "bounding_sphere_m": 0.55036,
+    "streaming": {
+      "priority_weight": 0.7,
+      "hlod_mergeable": false
+    },
+    "render_profiles": {
+      "holo": {
+        "entry": "dist/zanda-funerea-pbr.10d",
+        "section": "HOLO:0x0306",
+        "harmonic_order_max": 12
+      },
+      "lod0": {
+        "entry": "dist/lods/lod0.10d",
+        "screen_px_min": 160
+      },
+      "lod1": {
+        "entry": "dist/lods/lod1.10d",
+        "screen_px_min": 64
+      },
+      "lod2": {
+        "entry": "dist/lods/lod2.10d",
+        "screen_px_min": 24
+      },
+      "impostor": {
+        "entry": "dist/lods/zanda-funerea.impo",
+        "oct_grid": [
+          8,
+          8
+        ],
+        "screen_px_min": 4
+      }
+    },
+    "collision_hulls": {
+      "simple": [
+        {
+          "shape": "capsule",
+          "radius_m": 0.35,
+          "half_height_m": 0.55
+        }
+      ],
+      "complex": {
+        "entry": "dist/lods/lod1.10d",
+        "purpose": [
+          "foot_trace",
+          "decal_projection"
+        ]
+      }
+    },
+    "visibility_proxies": {
+      "occlusion_blocker": null,
+      "not_applicable_reason": "Non-occluder asset_class=fauna",
+      "shadow_proxy": "dist/lods/lod2.10d",
+      "sdf_gi_volume": {
+        "entry": "dist/zanda-funerea-pbr.10d",
+        "section": "HOLO:0x0306"
+      }
+    }
+  },
+  "physics_matter": {
+    "dynamics": {
+      "body_type": "kinematic_articulated",
+      "mass_kg": 0.8,
+      "friction_static": 0.75,
+      "friction_dynamic": 0.58,
+      "restitution": 0.05
+    },
+    "surface_materials": [
+      {
+        "tag": "ecopunk:Mat_fauna",
+        "traction": 0.7
+      }
+    ],
+    "fracture_destructibility": {
+      "destructible": false,
+      "not_applicable_reason": "Non-violent commons preservation invariant"
+    },
+    "thermodynamics_weathering": {
+      "thermal_emission_c": 36.0,
+      "ignition_temp_c": null,
+      "wetness_porosity": 0.35,
+      "accumulation_up_mask": true
+    }
+  },
+  "kinematics_animation": {
+    "rig": {
+      "section": "SKL2",
+      "joint_count": 41,
+      "root_joint_index": 0
+    },
+    "ik_targets": [
+      {
+        "id": "ik_ground_contact",
+        "mode": "terrain_plant"
+      }
+    ],
+    "secondary_motion": {
+      "spring_chains": [],
+      "wind_hierarchy_vcol": null
+    },
+    "state_graph": {
+      "default_clip": "PerchIdleLook",
+      "clips": {
+        "PerchIdleLook": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.155
+        },
+        "GroundForageHop": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.155
+        },
+        "CrestRaiseCall": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.155
+        },
+        "TakeoffWingbeat": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.155
+        },
+        "SoarGlideTurn": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.155
+        },
+        "BranchAlightFoldWings": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.155
+        },
+        "PreenFeathers": {
+          "duration_s": 1.4,
+          "looping": true,
+          "stride_m": 0.155
+        }
+      }
+    },
+    "not_applicable_reason": null,
+    "morph_targets": [
+      "morph_ThroatSyrinxCallInflate",
+      "morph_CrestRaiseSpread",
+      "morph_PlumageFluffRuffle"
+    ]
+  },
+  "interactions_affordances": {
+    "trigger_volumes": [
+      {
+        "id": "trigger_eucalypt_branch_perch",
+        "shape": "sphere",
+        "radius_m": 28.0,
+        "kind": "fauna_trigger"
+      },
+      {
+        "id": "trigger_flock_call_chorus",
+        "shape": "sphere",
+        "radius_m": 28.0,
+        "kind": "fauna_trigger"
+      },
+      {
+        "id": "trigger_seed_or_blossom_forage",
+        "shape": "sphere",
+        "radius_m": 28.0,
+        "kind": "fauna_trigger"
+      },
+      {
+        "id": "trigger_takeoff_on_approach",
+        "shape": "sphere",
+        "radius_m": 28.0,
+        "kind": "fauna_trigger"
+      },
+      {
+        "id": "trigger_inspect_specimen",
+        "shape": "sphere",
+        "radius_m": 28.0,
+        "kind": "fauna_trigger"
+      }
+    ],
+    "smart_object_slots": [
+      {
+        "affordance_iri": "ecopunk:BranchPerch",
+        "id": "socket_perch",
+        "max_concurrent": 2
+      },
+      {
+        "affordance_iri": "ecopunk:BeakForage",
+        "id": "socket_beak",
+        "max_concurrent": 1
+      },
+      {
+        "affordance_iri": "ecopunk:InspectableSpecimen",
+        "id": "socket_inspect",
+        "max_concurrent": 4
+      }
+    ],
+    "state_machine": {
+      "script_abi": "vibe:0.1/actuation-scalar",
+      "controller": "source/actuation.vibe",
+      "trust_principal": "PermissiveCommons"
+    },
+    "navigation_markup": {
+      "navmesh_carve": "dynamic_obstacle",
+      "traversal_cost_multiplier": 1.0
+    },
+    "eont_section": "EONT:SectionType=17"
+  },
+  "sensory_spectral_acoustic": {
+    "surface_optical": {
+      "albedo": "dist/zanda-funerea-albedo.png",
+      "normal": "dist/zanda-funerea-normal.png",
+      "orm": "dist/zanda-funerea-orm.png"
+    },
+    "acoustic_profile": {
+      "cues": [
+        {
+          "id": "cue.call",
+          "entry": "dist/zanda-funerea-call.qac",
+          "loudness_db_1m": 62.0
+        }
+      ]
+    },
+    "non_visual_stimuli": {
+      "emf_entry": "dist/zanda-funerea-field.emf",
+      "m64_entry": "dist/zanda-funerea-substrate.m64"
+    }
+  },
+  "persistence_provenance": {
+    "serialization": {
+      "delta_fields": [
+        "world_pos64",
+        "yaw_rad",
+        "state_id"
+      ],
+      "dirty_bit_mask_bits": 16
+    },
+    "provenance_rights": {
+      "creator": "Timothy Charles Holborn",
+      "license_spdx": "CC-BY-NC-ND-4.0",
+      "human_rights_note": "UDHR Article 27(2) and ICESCR Article 15(1)(c); Permissive Commons"
+    },
+    "historical_epoch_clock": {
+      "valid_from_year": 2013,
+      "valid_to_year": 2026
+    },
+    "inventory_yield": {
+      "stowable": false,
+      "inspection_lore_q42": "dist/taxon.q42"
+    }
+  },
+  "twin_family_manifest": {
+    "schema": "TwinFamilyManifest/v1",
+    "primary_phenotype": "male",
+    "dimorphic": true,
+    "sex_morphs": [
+      {
+        "id": "male",
+        "note": "Dusky black, small yellow cheek, yellow tail panels, and a dark bill."
+      },
+      {
+        "id": "female",
+        "note": "Larger yellow cheek patch and a paler bill."
+      }
+    ]
+  }
+}

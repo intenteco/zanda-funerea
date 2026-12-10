@@ -1,0 +1,9 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/zanda-funerea#SpecimenShape> a sh:NodeShape ;
+    sh:targetNode <https://ecopunk.org/entity/taxa/zanda-funerea> ;
+    sh:property [ sh:path eco:bodyLengthM ; sh:minCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path eco:bodyPlan ; sh:minCount 1 ] ;
+    sh:property [ sh:path eco:groundContact ; sh:minCount 1 ] .
