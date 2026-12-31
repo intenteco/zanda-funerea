@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/zanda-funerea",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/zanda-funerea",
   "slug": "zanda-funerea",
   "title": "Zanda funerea (Yellow-tailed Black-Cockatoo)",
   "source_repo": "eco-intent",

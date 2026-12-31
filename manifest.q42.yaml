@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/zanda-funerea"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/zanda-funerea"
 "@type": "HypermediaAssetManifest"
 name: "zanda-funerea"
 slug: "zanda-funerea"
@@ -45,3 +45,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:70fcd542a09bff2e13e7942138a9a00761112c754a1ce1649cf9ebe3c4880d01"
   pre_upgrade_sha256: "70fcd542a09bff2e13e7942138a9a00761112c754a1ce1649cf9ebe3c4880d01"
+
+spatial_boundaries:
+  aabb_min_m: [-0.0549, 0.0, -0.4221]
+  aabb_max_m: [0.0549, 0.4009, 0.3117]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

@@ -11,7 +11,7 @@ pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
 
 pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
     return {
-        entity_iri: "https://ecopunk.org/entity/taxa/zanda-funerea",
+        entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/zanda-funerea",
         domain: "biosphere",
         grounded_datum_y_m: terrain_y,
         mechanism_state: "perch_idle_look",
@@ -59,7 +59,7 @@ pure fn on_macro(macro_id: f64, season_01: f64) {
 
 pure fn summarize_observation(satiety_01: f64, visitors: f64) {
     return {
-        entity_iri: "https://ecopunk.org/entity/taxa/zanda-funerea",
+        entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/zanda-funerea",
         asset_class: "fauna",
         load_01: clamp(satiety_01, 0.0, 1.0),
         visitor_count: visitors,
@@ -72,3 +72,9 @@ let sample_tick = on_tick(0.05, 0.4, 1.2);
 let sample_trigger = on_trigger(1.0, 8.0);
 let sample_macro = on_macro(1.0, 0.6);
 let sample_summary = summarize_observation(0.5, 1.0);
+
+let host_dispatch = capability.invoke("biosphere.fauna.step_kinematics", {
+    entity_iri: "https://ns.civics.au/entity/taxa/zanda-funerea",
+    asset_class: "avian_fauna",
+    state: sample_spawn
+});

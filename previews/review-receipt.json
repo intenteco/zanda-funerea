@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 233408,
-    "path": "\\\\?\\C:\\github\\eco-intent\\zanda-funerea\\dist\\zanda-funerea.10d",
+    "path": "\\/?/<workspace>/eco-intent/zanda-funerea/dist/zanda-funerea.10d",
     "sha256": "6fa735fbad983e0dbc377378c5c3f0bc291649691ea788aa81750c28da6d4d60"
   },
   "textures": {
