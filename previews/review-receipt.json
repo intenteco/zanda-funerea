@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 2180736,
-    "path": "\\\\?\\C:\\github\\eco-intent\\zanda-funerea\\dist\\zanda-funerea-pbr.10d",
+    "path": "zanda-funerea/dist/zanda-funerea-pbr.10d",
     "sha256": "d9904ce403f4c2de6a370ee5e35cd8b6aaf3ea146ab457362fc4bbae5f1f8684"
   },
   "textures": {
     "asset_key": "outputs/zanda-funerea-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\zanda-funerea\\dist\\zanda-funerea.hmc",
+    "hmc_path": "zanda-funerea/dist/zanda-funerea.hmc",
     "hmc_sha256": "eaf49c852f526ab25de8087b3b5fc6c42e33212ac405c12c691005278b12c16c",
     "requested": 0,
     "resident": 0
